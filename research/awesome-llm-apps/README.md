@@ -52,3 +52,12 @@ and authenticated negative tests remain pending. This is original adaptation,
 not copied upstream executable code.
 
 Run: `python3 -B -m unittest -v specops.test_delegation`.
+
+## Second implementation slice (2026-11-30)
+
+- A09: `specops/panel.py` reconciles independently submitted findings without majority voting, retaining minority evidence and rejecting artifact drift, duplicate reviews and worker self-review. It does not establish genuine reviewer independence or verify evidence authenticity.
+- A01/A03/A09: cross-version CI now includes both new offline test modules. CI execution itself must be observed separately.
+- A07/A08: SENTIENCE [PR #3](https://github.com/fr3k-d3v/fr3k-sentience/pull/3), commit `05beca634cb9c4c6945b37fd03b3928a5f090a1a`, adds literal scoped lexical retrieval, bounded results and optional mode filtering to its existing memory API. Host suite: 29 tests and 14 subtests passed. Vector/semantic retrieval, live deployment and physical acceptance remain pending.
+- All 14 README sources now inspected at least in part. No upstream executables installed; full implementation audits and nested licence checks remain outstanding.
+
+Fleet capability tool observation confirms agent-reported capability metadata is not an authorization grant. No direct dispatch adapter added. SENTIENCE main is documentation-only; the memory PR deliberately targets an existing source-bearing feature branch. GOETIA runtime authoritative source remains unidentified.

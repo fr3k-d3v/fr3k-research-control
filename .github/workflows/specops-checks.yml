@@ -29,3 +29,4 @@ jobs:
           for module in contract fleet_observe converge fleet_transport journal; do
             python -I -B "specops/$module.py"
           done
+          python -B -m unittest -v specops.test_delegation specops.test_panel
