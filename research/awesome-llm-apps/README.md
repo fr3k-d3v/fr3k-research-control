@@ -40,3 +40,15 @@ A01–A03 may be reviewed in parallel; A04 depends on the approved tool authorit
 ## Evidence
 
 See manifest.json for content hashes. The local tests validate the inventory only, not the upstream code or hardware.
+
+## First implementation slice
+
+`specops/delegation.py` adapts A01/A03 patterns as a pure proposal function,
+reusing the existing task contract. It selects a specialist using exact
+capability and authority-mode matching, separates the four roles, and emits a
+deterministic brief digest. It does not authenticate the capability catalog,
+acquire leases, dispatch jobs, or authorize anything. Fleet-side integration
+and authenticated negative tests remain pending. This is original adaptation,
+not copied upstream executable code.
+
+Run: `python3 -B -m unittest -v specops.test_delegation`.
