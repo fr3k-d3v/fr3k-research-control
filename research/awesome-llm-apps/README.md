@@ -1,0 +1,42 @@
+# Awesome LLM Apps adoption register
+
+2026-11-30 — source presence verified, runtime adoption pending.
+
+Upstream: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678
+Root Apache-2.0 license verified; inspect nested licenses, notices and dependencies before copying. No third-party executable code installed or run.
+
+Fleet remains the sole orchestrator. SpecOps already supplies contract validation, independent receipt identity checks, bounded convergence and a hash-chained evidence index; extend those instead of replacing them. Existing dynamic UI work remains canonical. Advisor proposes, worker executes only granted Fleet capability, verifier independently checks evidence. No worker or generated UI grants authority.
+
+## Ordered work register
+
+| ID | Priority | Target | Source | Adoption decision | Acceptance gate |
+|---|---|---|---|---|---|
+| A01 | P0 | GOETIA / SpecOps | [advisor-orchestrator-worker](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/agent_skills/advisor-orchestrator-worker) | Reuse brief and review patterns; reject permission bypass and temp-directory-only isolation. | Worker identity, task hash, independent verifier, bounded retries, no direct shell dispatch. |
+| A02 | P0 | Fleet / SpecOps journal | [trust_gated_agent_team](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/advanced_ai_agents/multi_agent_apps/trust_gated_agent_team) | Reuse audit presentation, not trust scores or a second journal. | Existing journal plus externally signed checkpoint; tamper and replacement tests. |
+| A03 | P0 | Fleet router | [multi_mcp_agent_router](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/mcp_ai_agents/multi_mcp_agent_router) | Reuse specialist tool catalogs; authorize server side. | Deny cross-role tools, stale manifests, unauthorized requests; no second queue. |
+| A04 | P0 | SENTIENCE / dynamic UI | [ai-mcp-app-builder](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/generative_ui_agents/ai-mcp-app-builder) | Review MCP app templates and bridge; self-host isolated sandbox, deny arbitrary remote servers. | No host secrets, default-deny network, CSP, signed approved tool catalog, mobile rendering. |
+| A05 | P1 | SpecOps | [self-improving-agent-skills](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/agent_skills/self-improving-agent-skills) | Reuse eval feedback loops; candidate skills are untrusted. | Held-out regressions, bounded iterations, human release gate, rollback. |
+| A06 | P1 | Fleet / SENTIENCE | [openai_remote_mcp_bridge](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/mcp_ai_agents/openai_remote_mcp_bridge) | Reuse transport patterns only; use scoped credentials. | Reject scope escalation, redirects, unapproved endpoints and replay. |
+| A07 | P1 | SENTIENCE memory | [multi_llm_memory](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/advanced_llm_apps/llm_apps_with_memory_tutorials/multi_llm_memory) | Reuse model-independent schema; no cross-user leakage. | Consent, deletion, provenance and partition tests. |
+| A08 | P1 | REDMAGIC knowledge | [local_hybrid_search_rag](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/rag_tutorials/local_hybrid_search_rag) | Assess lexical plus vector retrieval without cloud requirement. | Offline recall, latency, RAM and battery on actual phone. |
+| A09 | P1 | SpecOps review | [llm_panel_agent_team](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/advanced_ai_agents/multi_agent_apps/agent_teams/llm_panel_agent_team) | Reuse independent review roles; disagreement does not imply correctness. | Blind reviewer, held-out faults, evidence-backed verdicts. |
+| A10 | P1 | Research discovery | [release_radar_agent](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/always_on_agents/release_radar_agent) | Reuse ranking and deduplication; no second scheduler. | Zero-star inclusion, pinned commit, license checks, repeat-run idempotence. |
+| A11 | P1 | SENTIENCE / architecture UI | [excaliflow](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/advanced_llm_apps/excaliflow) | Reuse graph representation and renderer; diagram is not actual state. | Render sanitized verified topology and label simulated nodes. |
+| A12 | P1 | REDMAGIC / Hermes | [headroom_context_optimization](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/advanced_llm_apps/llm_optimization_tools/headroom_context_optimization) | Compare with current context controls; preserve essential instructions. | Measure token reduction, recall, latency and quality on held-out tasks. |
+| A13 | P1 | Watch / SENTIENCE | [voice_rag_openaisdk](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/voice_ai_agents/voice_rag_openaisdk) | Reuse conversational retrieval patterns; evaluate separately from local voice engine. | Real device audio, latency, interruptions, privacy and offline fallback. |
+| A14 | P1 | Research / GOETIA | [project-graveyard](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/416f8569c805fcde6125a2531760637be690f678/agent_skills/project-graveyard) | Read-only project discovery; no automatic deletion or resurrection. | Deduplicate repositories, classify with evidence, approve restart explicitly. |
+
+## Execution sequence
+
+- [x] Pin upstream commit, root license and all 14 README blobs.
+- [x] Reconcile with existing SpecOps and dynamic UI architecture.
+- [ ] A01–A03: reconcile actual Fleet delegation/authority APIs; implement missing adapters only.
+- [ ] A04: compare with existing dynamic UI renderer; prototype in disposable sandbox with no credentials.
+- [ ] A05–A14: implement isolated candidates after P0 contracts; record independent test receipts.
+- [ ] Physical and production acceptance through existing Fleet authority.
+
+A01–A03 may be reviewed in parallel; A04 depends on the approved tool authority contract. No automatic release or deployment. Source presence is not code review or test evidence. Full README inspection was limited to the four P0 examples; the remaining ten are candidate proposals.
+
+## Evidence
+
+See manifest.json for content hashes. The local tests validate the inventory only, not the upstream code or hardware.
