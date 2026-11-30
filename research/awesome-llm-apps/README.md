@@ -61,3 +61,12 @@ Run: `python3 -B -m unittest -v specops.test_delegation`.
 - All 14 README sources now inspected at least in part. No upstream executables installed; full implementation audits and nested licence checks remain outstanding.
 
 Fleet capability tool observation confirms agent-reported capability metadata is not an authorization grant. No direct dispatch adapter added. SENTIENCE main is documentation-only; the memory PR deliberately targets an existing source-bearing feature branch. GOETIA runtime authoritative source remains unidentified.
+
+## Local runtime acceptance — 2026-11-30
+
+- Pantheon source PR #2: https://github.com/fr3k-d3v/fr3k-digital-pantheon/pull/2; pinned release 58a12070340d0f101a9f754014288c6edb90f739 activated using the existing rollback-capable release executor. 69 host tests passed, health readback matched SHA, registry 156 identities/72 pairs, Paimon entity lookup passed. Previous release 85c48c8 retained. Fleet deployment job 2fcc0ca510a044e9b255f63cdb0c6add, exit 0. This is local OBSERVE runtime activation, not unrestricted worker authority.
+- Live panel smoke test: Fleet job f77bae8371084e1db0f2d5abd4fed927, terminal exit 2, durable advisory receipt awesome-llm-live-panel-20261130-01. Two local models returned valid indexed reviews. The judge accepted the honesty criterion; the second reviewer requested revision of an explicit statement that no tests had run. Panel preserved dissent and blocked advancement. This is a real negative acceptance result, not a successful model-quality gate. The worker and second reviewer share a model; third-model independence is unverified. No external action ran.
+- SENTIENCE source PR #3: 132 Python tests and 18 subtests passed on Omarchy. REDMAGIC connected via ADB; two installed SENTIENCE package variants observed. No app installation or hardware acceptance performed.
+- SpecOps cross-version CI run 46368613232 concluded success for 305112bc54fe22c000300f0219ee81e6869bf67a. All 80 local tests passed.
+
+Remaining: calibrate an independent reviewer, connect authenticated Fleet dispatch only via its actual server-side authority contracts, evaluate local embedding model availability, integrate generative UI, and verify device deployment. No claim of full adoption of all fourteen candidates.
