@@ -1,0 +1,7 @@
+# Implementation checkpoint — 2026-12-02
+
+- Reference adapter commit: 72746d205d489319f6f46cedf4543d73e5b536fb.
+- Exact committed source read back and executed on Omarchy: eight unittest cases passed, exit 0. Covers source identity, hashing, deduplication, snapshot states, stale/cross-source rejection, size/time validation, lease prechecks and static HTML auditing. Pure offline reference; no authenticated production authority or network client.
+- Source acquisition: seven of eight exact pinned revisions fetched into isolated Git object stores, without checkout/build/install or submodule execution. Independent manifest inspection confirmed FETCH_HEAD and tree for all seven. Open Design initial fetch timed out; filtered retry exited 128; no FETCH_HEAD. Cause unresolved.
+- Manifest observations: DeepSeek Harness pnpm 11.28.5, root postinstall; html-video pnpm 9.15.0, build/typecheck/test/smoke; Firecrawl MCP root prepare; GBrain bun.lock and test scripts; Agent Keyboard Gradle; No Slop Design and Stageshow skill files.
+- Next gates: review lifecycle scripts and dependencies, build in isolated disposable workspace, compare each adapter against baseline, test Android signed caller and physical target, integrate into existing authoritative services only after acceptance. No external production deployments, upstream code execution, subscriptions, or paid provider activation occurred. Open Design and subscriber spreadsheet remain blocked.
